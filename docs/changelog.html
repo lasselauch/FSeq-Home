@@ -37,6 +37,31 @@
 <section class="changelog-body">
 
 	<div class="changelog-meta">
+		<span class="version-pill">v0.3.0</span>
+		<span class="changelog-date">December 2, 2026</span>
+	</div>
+
+	<h3>✨ New</h3>
+	<ul>
+		<li><strong>FSeq is now free</strong> — No license key, no trial, no activation. FSeq starts straight into the main window.</li>
+		<li><strong>Please update before 31 March 2027</strong> — Versions up to 0.2.2 check their license online at every start. The service behind that check shuts down on that date, and those versions will no longer start afterwards.</li>
+	</ul>
+
+	<h3>💎 Improvements</h3>
+	<ul>
+		<li><strong>Faster sequence search</strong> — Scanning large folder trees for sequences is several times faster, most noticeably on Windows.</li>
+		<li><strong>Faster file search</strong> — File sizes and dates are collected in the background instead of holding up the window when a search returns many files.</li>
+		<li><strong>Faster start</strong> — FSeq no longer waits for an online license check when it launches.</li>
+	</ul>
+
+	<h3>🐞 Fixes</h3>
+	<ul>
+		<li><strong>Large folders</strong> — Sequences in folders with more than 5,000 files are listed once and complete, instead of split into pieces or missing.</li>
+		<li><strong>Reload</strong> — Size and date of a sequence are read again on every search, so they are current after a re-render.</li>
+		<li><strong>Sequence detection</strong> — Sequences are found when files with a suffix after the frame number share a folder (shot.0001.exr next to shot.0001_crypto.exr), and unpadded frame numbers such as shot.8.exr to shot.12.exr stay one sequence.</li>
+	</ul>
+
+	<div class="changelog-meta">
 		<span class="version-pill">v0.2.2</span>
 		<span class="changelog-date">October 26, 2026</span>
 	</div>
