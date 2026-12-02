@@ -822,3 +822,27 @@ hr {
 @media (max-width: 736px) {
 	.ribbon { font-size: 0.8em; }
 }
+
+/* One download button per system: see the script in index.html's <head> */
+.os-mac .dl-win,
+.os-win .dl-mac {
+	display: none;
+}
+
+/* ...and a small line under the buttons that leads to the other system */
+.other-download {
+	display: none;
+	font-size: 0.75em;
+	margin: -0.25em 0 1em;
+}
+.os-mac .other-download,
+.os-win .other-download {
+	display: block;
+}
+.other-download span { display: none; }
+.os-mac .other-download .alt-win,
+.os-win .other-download .alt-mac {
+	display: inline;
+}
+.other-download a { border-bottom: solid 1px currentColor; }
+#header .other-download a { color: #fff; }
