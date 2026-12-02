@@ -6,6 +6,34 @@
     <description>Most recent updates to FSeq</description>
     <language>en</language>
     <item>
+      <title>Version 0.3.0</title>
+      <sparkle:version>0.3.0</sparkle:version>
+      <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+      <pubDate>Wed, 02 Dec 2026 21:43:45 +0000</pubDate>
+      <description><![CDATA[
+<h2>What's New in FSeq 0.3.0</h2>
+<h3>✨ New</h3>
+<ul>
+  <li><strong>FSeq is now free</strong>: No license key, no trial, no activation. FSeq starts straight into the main window.</li>
+  <li><strong>Please update before 31 March 2027</strong>: Versions up to 0.2.2 check their license online at every start. The service behind that check shuts down on that date, and those versions will no longer start afterwards.</li>
+</ul>
+<h3>💎 Improvements</h3>
+<ul>
+  <li><strong>Faster sequence search</strong>: Scanning large folder trees for sequences is several times faster, most noticeably on Windows.</li>
+  <li><strong>Faster file search</strong>: File sizes and dates are collected in the background instead of holding up the window when a search returns many files.</li>
+  <li><strong>Faster start</strong>: FSeq no longer waits for an online license check when it launches.</li>
+</ul>
+<h3>🐞 Fixes</h3>
+<ul>
+  <li><strong>Large folders</strong>: Sequences in folders with more than 5,000 files are listed once and complete, instead of split into pieces or missing.</li>
+  <li><strong>Reload</strong>: Size and date of a sequence are read again on every search, so they are current after a re-render.</li>
+  <li><strong>Sequence detection</strong>: Sequences are found when files with a suffix after the frame number share a folder (shot.0001.exr next to shot.0001_crypto.exr), and unpadded frame numbers such as shot.8.exr to shot.12.exr stay one sequence.</li>
+</ul>
+]]></description>
+      <enclosure url="https://github.com/lasselauch/FSeq-Home/releases/download/v0.3.0/FSeq_0.3.0.dmg" sparkle:os="macos" sparkle:edSignature="7Bg8TODtgvrzfXIsnLo5dMXJGyzkMyaefO7W7yvZ7ec3gNwdbzEWnqVjuhYgV+UqxvvSZyCWQ3dLReoHCXhbBw==" length="44394443" type="application/octet-stream" />
+      <enclosure url="https://github.com/lasselauch/FSeq-Home/releases/download/v0.3.0/FSeq_0.3.0.exe" sparkle:os="windows" sparkle:installerArguments="/SILENT" length="58293961" type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 0.2.2</title>
       <sparkle:version>0.2.2</sparkle:version>
       <sparkle:shortVersionString>0.2.2</sparkle:shortVersionString>
@@ -43,31 +71,6 @@
 ]]></description>
       <enclosure url="https://github.com/lasselauch/FSeq-Home/releases/download/v0.2.1/FSeq_0.2.1.dmg" sparkle:os="macos" sparkle:edSignature="t6wPsmLKLYnqdr7lksuGttvvtggxji2ZivgkZaJ0PByg22lO3GxyfHlCIdneU6OHskGB55Z2aa1taiv30ipWAg==" length="50921350" type="application/octet-stream" />
       <enclosure url="https://github.com/lasselauch/FSeq-Home/releases/download/v0.2.1/FSeq_0.2.1.exe" sparkle:os="windows" sparkle:installerArguments="/SILENT" length="62280994" type="application/octet-stream" />
-    </item>
-    <item>
-      <title>Version 0.2.0</title>
-      <sparkle:version>0.2.0</sparkle:version>
-      <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
-      <pubDate>Mon, 16 Feb 2026 08:33:53 +0000</pubDate>
-      <description><![CDATA[
-<h2>What's New in FSeq 0.2.0</h2>
-<h3>✨ New</h3>
-<ul>
-  <li><strong>Auto-update system</strong>: Check for updates and download them automatically. Powered by Sparkle 2.x (macOS) and WinSparkle (Windows) with EdDSA signing. Available updates show as a badge on the tray icon.</li>
-  <li><strong>Renamer redesign</strong>: Complete UI overhaul inspired by Windows PowerRename. Vertical split layout with token-based patterns ($name, $ext, $date), visual case buttons, per-item checkboxes, and persistent undo history with Ctrl+Z.</li>
-  <li><strong>Right-Click-Menu</strong>: Rename &amp; Delete Sequences/Files</li>
-</ul>
-<h3>💎 Improvements</h3>
-<ul>
-  <li><strong>ESC to Abort</strong>: Abort all sequence and file searches</li>
-  <li><strong>Drag and Drop</strong>: Folder-drag from outside to change rootfolder. Moving/Copying files and sequences out of FSeq</li>
-  <li><strong>PySide upgrade</strong>: For future compatibility</li>
-  <li><strong>License framework</strong>: Improved</li>
-  <li>Undo for rename and delete (guided Trash restore)</li>
-</ul>
-]]></description>
-      <enclosure url="https://github.com/lasselauch/FSeq-Home/releases/download/v0.2.0/FSeq_0.2.0.dmg" sparkle:os="macos" sparkle:edSignature="V0A/0GKI2XZzVTflwAQ7MzEblfCYC8BEAZVUfR5gGjjt2nGS2ucMyOsShgLopmeqlG7EZmmNtMNNKb78p+6wBg==" length="50681205" type="application/octet-stream" />
-      <enclosure url="https://github.com/lasselauch/FSeq-Home/releases/download/v0.2.0/FSeq_0.2.0.exe" sparkle:os="windows" sparkle:installerArguments="/SILENT" length="59088558" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
