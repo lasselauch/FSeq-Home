@@ -846,3 +846,20 @@ hr {
 }
 .other-download a { border-bottom: solid 1px currentColor; }
 #header .other-download a { color: #fff; }
+
+/* "Get FSeq": the system name is only spelled out when both buttons show */
+.os-mac .os-name,
+.os-win .os-name {
+	display: none;
+}
+
+/* Pay-what-you-want button: just the heart next to the download button.
+   On phones the buttons stack full width, so the words come back there. */
+.button.support { padding: 0 1.1em; }
+.button.support .heart { margin-right: 0; }
+.button.support .support-label { display: none; }
+
+@media screen and (max-width: 480px) {
+	.button.support .heart { margin-right: 0.45em; }
+	.button.support .support-label { display: inline; }
+}
